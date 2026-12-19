@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Kai Po Che! Rooftop Duel</title>
+<meta name="description" content="A two-button kite fighting duel for event booths. Hold to pull, let go to spin, cross strings and pull to cut.">
+<style>
+@font-face{font-family:B;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400 800}
+html,body{margin:0;height:100%;background:#2a1440;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;cursor:none}
+canvas{display:block;width:100vw;height:100vh;height:100dvh}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Rooftop Duel, a two-player kite fighting game. Each player holds one button to pull their kite string."></canvas>
+<script>
+(function() {
+'use strict';
+const bundled = {};
+bundled["util.js"] = (() => {
+const TAU = Math.PI * 2;
+const cl = (x, a, b) => (x < a ? a : x > b ? b : x);
+const mix = (a, b, t) => a + (b - a) * t;
+const wrap = a => { a = (a + Math.PI) % TAU; return (a < 0 ? a + TAU : a) - Math.PI; };
+
+// Small seeded generator (mulberry32) so robot matches can be replayed exactly.
+const rng = seed => () => {
+  seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+
+return { cl, rng, TAU, mix, wrap };
+})();
+bundled["sim.js"] = (() => {
+// The duel itself: two kites, two strings, no drawing and no DOM, so it runs the same
+// in the browser and in node tests. Units are design pixels on a 1600 x 900 field.
+const { TAU, cl, mix, wrap, rng } = bundled["util.js"];
+const W = 1600, H = 900;
+const LOW = H - 200, CEIL = 70, TOP = 430;
+const ANCHOR = [[W * 0.3, H - 96], [W * 0.7, H - 96]];
+
+// Tuning. Checked by test/balance.test.js with robot players.
+const K = {
+  atk: 0.5,     // string damage per second at a full-speed saw
+  base: 0.12,   // damage that happens just from strings touching
+  slack: 1.9,   // a slack (not pulled) string takes this much more damage
+  regen: 0.06,  // string repair per second while not touching
+  gust: 16,     // seconds into a round when the wind starts pushing kites together
+  roundPause: 2.4
+};
+
+function makeKite(side, o = {}) {
+  const [ax, ay] = ANCHOR[side];
+  return Object.assign({
+    side, ax, ay,
+    x: side ? W * 0.7 : W * 0.3, y: H * 0.42,
+    a: side ? -Math.PI + 1.15 : -1.15, v: 160, w: 0,
+    hold: false, hp: 1, cut: 0, spin: side ? -1 : 1,
+    heat: 0, saw: 0, think: 0, goal: null, z: 36, tail: []
+  }, o);
+}
+
+function fly(k, dt, wind) {
+  if (k.cut) { // a cut kite drifts away on the wind, turning over
+    k.cut += dt;
+    k.x += (wind * 1.6 + 40 * Math.sin(k.cut * 2.2 + k.side * 3)) * dt;
+    k.y += (36 + 24 * Math.sin(k.cut * 3)) * dt;
+    k.a += (1.5 + Math.sin(k.cut * 2)) * dt * k.spin;
+    return;
+  }
+  if (k.hold) { k.v += (TOP - k.v) * dt * 4.2; k.w *= Math.exp(-dt * 16); }
+  else { k.v *= Math.exp(-dt * 2.3); k.w += (k.spin * 3.9 - k.w) * dt * 7; }
+  k.a = wrap(k.a + k.w * dt);
+  k.x += Math.cos(k.a) * k.v * dt + wind * 0.42 * dt;
+  k.y += Math.sin(k.a) * k.v * dt + (k.hold ? 0 : 17) * dt;
+  const l = 40, r = W - 40;
+  if (k.x < l) { k.x = l; turn(k, dt, 0); }
+  if (k.x > r) { k.x = r; turn(k, dt, Math.PI); }
+  if (k.y < CEIL) { k.y = CEIL; turn(k, dt, Math.PI / 2); }
+  if (k.y > LOW) { k.y = LOW; turn(k, dt, -Math.PI / 2, 9); }
+  k.tail.unshift([k.x - Math.cos(k.a) * k.z * 1.05, k.y - Math.sin(k.a) * k.z * 1.05]);
+  if (k.tail.length > 15) k.tail.pop();
+}
+const turn = (k, dt, to, f = 5) => { k.a = wrap(k.a + wrap(to - k.a) * cl(dt * f, 0, 1)); };
+
+// The string as four straight pieces that sag when slack.
+function line(k) {
+  const mx = (k.x + k.ax) / 2, my = (k.y + k.ay) / 2 + (k.hold ? 8 : 40);
+  return [[k.x, k.y], [mix(k.x, mx, 0.62), mix(k.y, my, 0.62)], [mx, my], [mix(k.ax, mx, 0.55), mix(k.ay, my, 0.6)], [k.ax, k.ay]];
+}
+
+// Where two strings cross, and which pieces cross.
+function meet(a, b) {
+  const p = line(a), q = line(b);
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) {
+    const [x1, y1] = p[i], [x2, y2] = p[i + 1], [x3, y3] = q[j], [x4, y4] = q[j + 1];
+    const d = (x2 - x1) * (y4 - y3) - (y2 - y1) * (x4 - x3);
+    if (Math.abs(d) < 1e-6) continue;
+    const t = ((x3 - x1) * (y4 - y3) - (y3 - y1) * (x4 - x3)) / d;
+    const u = ((x3 - x1) * (y2 - y1) - (y3 - y1) * (x2 - x1)) / d;
+    if (t >= 0 && t <= 1 && u >= 0 && u <= 1) {
+      const ua = norm(x2 - x1, y2 - y1), ub = norm(x4 - x3, y4 - y3);
+      return { x: x1 + (x2 - x1) * t, y: y1 + (y2 - y1) * t, ua, ub };
+    }
+  }
+  return null;
+}
+const norm = (x, y) => { const n = Math.hypot(x, y) || 1; return [x / n, y / n]; };
+
+// How hard a kite saws across the other string: only while pulled, and only the
+// part of its motion that runs across that string, not along it.
+function saw(k, u) {
+  if (!k.hold) return 0;
+  const vx = Math.cos(k.a) * k.v, vy = Math.sin(k.a) * k.v;
+  return cl(Math.abs(vx * u[1] - vy * u[0]) / TOP, 0, 1);
+}
+
+function makeRound(o = {}) {
+  return { k: [makeKite(0, o.k0), makeKite(1, o.k1)], t: 0, clock: o.clock || 0, seed: o.seed || 1, cross: null, over: null };
+}
+
+// One step of a round. Returns an event when a string is cut.
+function stepRound(r, dt) {
+  r.t += dt; r.clock += dt;
+  const wind = 30 * Math.sin(r.clock * 0.31) + 15 * Math.sin(r.clock * 0.83 + r.seed);
+  const [a, b] = r.k;
+  const gust = 1 + Math.max(0, r.t - K.gust) / 8;
+  if (!r.over && r.t > K.gust) { // the wind herds the two kites together so a round can't stall
+    // each kite is blown over the other player's roof, so the strings have to cross
+    const pull = Math.min(90, (r.t - K.gust) * 6);
+    for (const k of r.k) {
+      const tx = r.k[1 - k.side].ax, ty = H * 0.4, dx = tx - k.x, dy = ty - k.y, n = Math.hypot(dx, dy) || 1;
+      if (n > 40) { k.x += dx / n * pull * dt; k.y += dy / n * pull * dt; }
+    }
+  }
+  for (const k of r.k) fly(k, dt, wind);
+  a.heat = b.heat = 0;
+  r.cross = null;
+  if (r.over) return null;
+  const p = meet(a, b);
+  if (!p) { for (const k of r.k) k.hp = Math.min(1, k.hp + K.regen * dt); a.saw = b.saw = 0; return null; }
+  r.cross = p; a.heat = b.heat = 1;
+  a.saw = saw(a, p.ub); b.saw = saw(b, p.ua);
+  const hurt = (me, them) => K.atk * gust * (K.base + (1 - K.base) * them.saw) * (me.hold ? 1 : K.slack) * dt;
+  const da = hurt(a, b), db = hurt(b, a);
+  a.hp -= da; b.hp -= db;
+  if (a.hp > 0 && b.hp > 0) return null;
+  const loser = a.hp <= b.hp ? 0 : 1;
+  const k = r.k[loser];
+  k.cut = 0.01; k.cutAt = [p.x, p.y]; k.hp = 0;
+  r.over = { loser, winner: 1 - loser, t: r.t, x: p.x, y: p.y };
+  return r.over;
+}
+
+// The computer player. Skill 0..1 sets how quickly and how well it aims.
+function brain(k, dt, foe, R, skill) {
+  if (k.cut) { k.hold = false; return; }
+  k.think -= dt;
+  if (k.think > 0) return;
+  k.think = mix(0.2, 0.045, skill);
+  const far = !k.goal || Math.hypot(k.goal[0] - k.x, k.goal[1] - k.y) < 70 || R() < 0.05;
+  if (far) {
+    const wander = !foe || foe.cut || R() > skill * 0.75 + 0.2;
+    k.goal = wander
+      ? [80 + R() * (W - 160), H * (0.14 + 0.5 * R())]
+      : [cl(foe.x + (foe.x > k.x ? 1 : -1) * (130 + 100 * R()), 60, W - 60), cl(mix(foe.y, foe.ay, 0.25 + 0.4 * R()), 110, LOW - 40)];
+  }
+  const d = Math.abs(wrap(Math.atan2(k.goal[1] - k.y, k.goal[0] - k.x) - k.a)), tol = mix(0.75, 0.34, skill);
+  k.hold = k.hold ? d < tol * 1.7 : d < tol;
+  if (k.heat && k.hp > 0.2 && R() < skill) k.hold = true; // a good player keeps pulling once strings meet
+  if (k.y > LOW - 70 && Math.sin(k.a) > 0.1) k.hold = false;
+}
+
+// A whole match between two robot players, for tests and for the attract-mode demo.
+function robotMatch(skillA, skillB, seed, firstTo = 3, dt = 1 / 90) {
+  const R = rng(seed), score = [0, 0], rounds = [];
+  let clock = 0;
+  while (score[0] < firstTo && score[1] < firstTo) {
+    const r = makeRound({ seed: seed + rounds.length, clock });
+    let ev = null;
+    while (!ev && r.t < 240) {
+      brain(r.k[0], dt, r.k[1], R, skillA);
+      brain(r.k[1], dt, r.k[0], R, skillB);
+      ev = stepRound(r, dt);
+    }
+    clock = r.clock;
+    if (!ev) { rounds.push({ t: r.t, winner: -1 }); break; }
+    score[ev.winner]++;
+    rounds.push({ t: ev.t, winner: ev.winner });
+  }
+  return { score, rounds, seconds: rounds.reduce((s, x) => s + x.t, 0) + rounds.length * K.roundPause };
+}
+
+
+return { W, H, K, makeRound, stepRound, brain, line };
+})();
+bundled["render.js"] = (() => {
+// Drawing. Everything is painted with canvas paths: no images, so the booth build is one file.
+const { TAU, cl, mix, rng } = bundled["util.js"];
+const { W, H, line } = bundled["sim.js"];
+const SIDE = [
+  { kite: ['#e8342f', '#ffd23f'], ui: '#ff6a55', name: 'RED', key: 'A', pattern: 'stripes' },
+  { kite: ['#2b5fd9', '#ff9f1c'], ui: '#6aa2ff', name: 'BLUE', key: 'L', pattern: 'dots' }
+];
+const CROWD = [['#1e8f6e', '#fff3d6'], ['#f46aa0', '#5b2a86'], ['#ffb100', '#c2255c'], ['#14b8c4', '#fff3d6'], ['#7a3ff2', '#ffd23f']];
+const F = 'B,system-ui,sans-serif', INK = '#3a1047';
+
+function makeView(C) {
+  const g = C.getContext('2d', { alpha: false });
+  const v = { g, S: 1, VW: W, VH: H, OX: 0, OY: 0, bg: null, fx: [], msg: [], clock: 0, contrast: false, reduceMotion: false };
+
+  v.size = () => {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    C.width = innerWidth * d; C.height = innerHeight * d;
+    v.S = Math.min(C.width / W, C.height / H);
+    v.VW = C.width / v.S; v.VH = C.height / v.S;
+    v.OX = (v.VW - W) / 2; v.OY = (v.VH - H) / 2;
+    v.bg = paint(v);
+  };
+  // Screen pixel (CSS) to field coordinates.
+  v.width = () => innerWidth;
+
+  v.say = (t, x, y, z, c, l = 1.2) => v.msg.push({ t, x: cl(x, 160, W - 160), y, z, c, l, m: l });
+  v.bits = (x, y, n, cols, sp = 280) => {
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * TAU, q = sp * (0.25 + Math.random());
+      v.fx.push({ x, y, u: Math.cos(a) * q, w: Math.sin(a) * q - 60, l: 0.5 + Math.random() * 0.7, c: cols[i % cols.length], z: 2 + Math.random() * 6, r: Math.random() * 6 });
+    }
+  };
+  v.spark = (p, hot) => v.fx.push({ x: p.x, y: p.y, u: (Math.random() - 0.5) * 220, w: -Math.random() * 200, l: 0.28, c: hot ? '#fff6b0' : '#ff5140', z: 2.8, r: 0 });
+
+  v.age = dt => {
+    v.clock += dt;
+    for (const p of v.fx) { p.l -= dt; p.x += p.u * dt; p.y += p.w * dt; p.w += 330 * dt; p.u *= 0.985; }
+    v.fx = v.fx.filter(p => p.l > 0);
+    for (const m of v.msg) m.l -= dt;
+    v.msg = v.msg.filter(m => m.l > 0);
+  };
+
+  // Start a frame: background, then a field transform with optional shake and zoom.
+  v.begin = (shake = 0, zoom = 1, fz = null) => {
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.drawImage(v.bg, 0, 0);
+    shake *= v.reduceMotion ? 0 : v.contrast ? 0.25 : 1;
+    const S = v.S * zoom, cx = ((fz ? fz.x : W / 2) + v.OX) * v.S, cy = ((fz ? fz.y : H / 2) + v.OY) * v.S;
+    const qx = shake * (Math.random() - 0.5) * v.S, qy = shake * (Math.random() - 0.5) * v.S;
+    g.setTransform(S, 0, 0, S, cx - (cx - v.OX * v.S) * zoom + qx, cy - (cy - v.OY * v.S) * zoom + qy);
+  };
+  v.flat = () => g.setTransform(v.S, 0, 0, v.S, v.OX * v.S, v.OY * v.S);
+
+  v.crown = (x, y, size = 1) => {
+    g.save(); g.translate(x, y); g.scale(size, size);
+    g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(-12, 0); g.lineTo(-12, -14); g.lineTo(-6, -6); g.lineTo(0, -17); g.lineTo(6, -6); g.lineTo(12, -14); g.lineTo(12, 0); g.fill();
+    g.restore();
+  };
+
+  v.flyer = (side, pull, champ, clock = v.clock) => {
+    const x = side ? W * 0.7 : W * 0.3, y = H - 70;
+    g.save(); g.translate(x, y); g.scale(side ? -1 : 1, 1);
+    if (pull) g.rotate(-0.05 + 0.02 * Math.sin(clock * 30));
+    g.fillStyle = g.strokeStyle = '#1d0d2b'; g.lineCap = 'round';
+    g.beginPath(); g.arc(0, -64, 12, 0, TAU); g.fill();
+    g.beginPath(); g.moveTo(-14, -50); g.lineTo(14, -50); g.lineTo(11, 0); g.lineTo(-11, 0); g.fill();
+    g.lineWidth = 8; g.beginPath();
+    g.moveTo(-12, -45); g.lineTo(-22, -25); g.lineTo(-3, pull ? -16 : -27);
+    g.moveTo(12, -45); g.lineTo(23, -27); g.lineTo(4, pull ? -38 : -29); g.stroke();
+    g.fillStyle = SIDE[side].kite[0]; g.fillRect(-16, -30, 8, 21); g.fillStyle = SIDE[side].kite[1]; g.fillRect(-19, -32, 14, 4); g.fillRect(-19, -9, 14, 4);
+    if (champ) v.crown(0, -76);
+    g.restore();
+  };
+
+  v.string = k => {
+    if (k.cut) {
+      const q = k.cutAt;
+      if (q && k.cut < 1.6) {
+        const end = k.x - 34 + 20 * Math.sin(k.cut * 9), p = [];
+        for (let i = 0; i <= 8; i++) { const t = i / 8; p.push([(1 - t) ** 2 * k.x + 2 * (1 - t) * t * (k.x - 20) + t * t * end, k.y + 120 * t * (1 - t) + 130 * t * t]); }
+        const curve = () => { g.beginPath(); g.moveTo(...p[0]); for (const pt of p.slice(1)) g.lineTo(...pt); g.stroke(); };
+        g.globalAlpha = 1 - k.cut / 1.6; g.strokeStyle = v.contrast ? '#1d0d2b' : 'rgba(40,10,50,.65)'; g.lineWidth = v.contrast ? 13 : 8; curve();
+        g.strokeStyle = '#fffbe2'; g.lineWidth = v.contrast ? 8 : 5; curve(); threadMarks(g, p, SIDE[k.side].pattern); g.globalAlpha = 1;
+      }
+      return;
+    }
+    const p = k.string || line(k), h = cl(k.hp, 0, 1), w = v.contrast ? 8 : 5;
+    const curve = (dx, dy) => { g.beginPath(); g.moveTo(p[0][0] + dx, p[0][1] + dy); for (let i = 1; i < 5; i++) g.lineTo(p[i][0] + dx, p[i][1] + dy); g.stroke(); };
+    g.lineCap = g.lineJoin = 'round';
+    g.strokeStyle = v.contrast ? '#1d0d2b' : 'rgba(40,10,50,.65)'; g.lineWidth = w + (v.contrast ? 5 : 3); curve(0, 2);
+    const j = k.heat ? 2.5 * Math.sin(v.clock * 90) : 0;
+    g.strokeStyle = h > 0.6 ? '#fffbe2' : h > 0.3 ? '#ffc23d' : '#ff3b30';
+    g.lineWidth = w + (k.heat ? 1.2 : 0); curve(j, j);
+    threadMarks(g, p.map(([x, y]) => [x + j, y + j]), SIDE[k.side].pattern);
+  };
+
+  v.kite = (k, arrow, clock = v.clock) => {
+    const [c, d] = SIDE[k.side].kite, z = k.z, t = k.tail;
+    if (t.length > 4 && !k.cut) {
+      g.lineCap = 'round';
+      for (let i = 1; i < t.length; i++) {
+        g.globalAlpha = 0.9 * (1 - i / t.length); g.strokeStyle = i % 4 < 2 ? c : d; g.lineWidth = 5 * (1 - i / t.length) + 1;
+        g.beginPath(); g.moveTo(...t[i - 1]); g.lineTo(t[i][0] + 3 * Math.sin(clock * 9 + i), t[i][1]); g.stroke();
+      }
+      g.globalAlpha = 1;
+    }
+    g.save(); g.translate(k.x, k.y); g.rotate(k.a + Math.PI / 2);
+    if (k.cut) g.scale(Math.cos(k.cut * 2.4) * 0.35 + 0.75, 1);
+    const b = k.hold ? 0.9 : 1; g.scale(z / 30, z / 30);
+    g.fillStyle = 'rgba(40,10,50,.22)'; shape(g, 6, 9, b); g.fill();
+    shape(g, 0, 0, b); g.fillStyle = c; g.fill();
+    g.save(); g.clip(); pattern(g, SIDE[k.side].pattern, 45);
+    const l = g.createLinearGradient(-30, -20, 30, 24);
+    l.addColorStop(0, 'rgba(255,255,255,.34)'); l.addColorStop(0.5, 'rgba(255,255,255,0)'); l.addColorStop(1, 'rgba(60,0,60,.28)');
+    g.fillStyle = l; g.fillRect(-40, -40, 80, 80); g.restore();
+    shape(g, 0, 0, b); g.strokeStyle = INK; g.lineWidth = v.contrast ? 4 : 2; g.stroke();
+    g.strokeStyle = v.contrast ? INK : 'rgba(60,20,20,.65)'; g.lineWidth = v.contrast ? 2.5 : 1.5; g.beginPath(); g.moveTo(0, -36); g.lineTo(0, 35); g.moveTo(-31 * b, -1); g.quadraticCurveTo(0, -20, 31 * b, -1); g.stroke();
+    g.fillStyle = d; g.beginPath(); g.moveTo(0, 30); g.lineTo(9, 45); g.lineTo(-9, 45); g.fill();
+    g.restore();
+    if (arrow && !k.cut) { // where the kite will go if pulled now
+      g.save(); g.translate(k.x, k.y); g.rotate(k.a); g.globalAlpha = k.hold ? 0.35 : 0.9; g.fillStyle = SIDE[k.side].ui;
+      for (let i = 0; i < 4; i++) { g.beginPath(); g.arc(56 + i * 16, 0, 4 - i * 0.6, 0, TAU); g.fill(); }
+      g.beginPath(); g.moveTo(130, 0); g.lineTo(115, -9); g.lineTo(115, 9); g.fill(); g.restore();
+    }
+  };
+
+  v.effects = () => {
+    for (const p of v.fx) { g.globalAlpha = cl(p.l * 2.4, 0, 1); g.fillStyle = p.c; g.save(); g.translate(p.x, p.y); g.rotate(p.r + p.l * 7); g.fillRect(-p.z / 2, -p.z / 2, p.z, p.z * 1.5); g.restore(); }
+    g.globalAlpha = 1;
+    for (const m of v.msg) {
+      const a = 1 - m.l / m.m, s = a < 0.12 ? mix(0.4, 1.15, a / 0.12) : a < 0.2 ? mix(1.15, 1, (a - 0.12) / 0.08) : 1;
+      g.globalAlpha = cl(m.l * 3, 0, 1); g.save(); g.translate(m.x, m.y - a * 26); g.rotate(-0.04); g.scale(s, s);
+      v.txt(m.t, 0, 0, Math.min(m.z, (W - 80) / (m.t.length * 0.56)), m.c); g.restore();
+    }
+    g.globalAlpha = 1;
+  };
+
+  v.txt = (t, x, y, z, c, al = 'center', o = 1) => {
+    g.font = `800 ${z}px ${F}`; g.textAlign = al; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    if (v.contrast && c !== INK && c !== '#b22935') {
+      const w = (g.measureText(t)?.width || t.length * z * 0.6) + z * 0.4, left = al === 'left' ? x - z * 0.2 : al === 'right' ? x - w + z * 0.2 : x - w / 2;
+      g.fillStyle = 'rgba(20,6,30,.94)'; g.fillRect(left, y - z * 0.62, w, z * 1.24);
+    }
+    if (o) { g.strokeStyle = INK; g.lineWidth = z * (v.contrast ? 0.28 : 0.2); g.strokeText(t, x, y); }
+    g.fillStyle = c; g.fillText(t, x, y);
+  };
+  v.rr = (x, y, w, h, r, c) => { g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill(); };
+  v.button = (x, y, side, pulse = 0) => {
+    const p = 1 + 0.05 * Math.sin(v.clock * 5 + pulse);
+    g.save(); g.translate(x, y); g.scale(p, p);
+    v.rr(-44, -40, 88, 86, 44, INK); v.rr(-40, -42, 80, 78, 40, SIDE[side].kite[0]);
+    g.save(); g.beginPath(); g.roundRect(-40, -42, 80, 78, 40); g.clip(); pattern(g, SIDE[side].pattern, 50); g.restore();
+    v.txt(SIDE[side].key, 0, -3, 44, '#fff'); g.restore();
+  };
+  v.pips = (x, y, n, of, side, dir) => {
+    for (let i = 0; i < of; i++) {
+      g.save(); g.translate(x + dir * i * 40, y); g.scale(0.5, 0.5); g.globalAlpha = i < n ? 1 : 0.45;
+      shape(g, 0, 0, 1); g.fillStyle = SIDE[side].kite[0]; g.fill(); g.save(); g.clip(); pattern(g, SIDE[side].pattern, 45); g.restore();
+      shape(g, 0, 0, 1); g.strokeStyle = INK; g.lineWidth = v.contrast ? 9 : 6; g.stroke(); g.restore();
+    }
+  };
+  v.bar = (x, y, w, h, col) => {
+    v.rr(x - w / 2 - 3, y - 3, w + 6, 20, 10, 'rgba(30,8,40,.55)');
+    if (h > 0.03) v.rr(x - w / 2, y, w * cl(h, 0, 1), 14, 7, h > 0.6 ? col : h > 0.3 ? '#ffc23d' : '#ff3b30');
+  };
+  v.bracket = (rounds, current) => {
+    v.txt('THE DRAW', W / 2, 100, 72, '#ffe45e');
+    const gap = 430, x0 = (W - (rounds.length - 1) * gap) / 2;
+    rounds.forEach((round, r) => round.forEach((m, i) => {
+      const x = x0 + r * gap, y = 200 + (i + 0.5) * 560 / round.length;
+      if (r) {
+        const px = x - gap, dy = 560 / rounds[r - 1].length / 2;
+        g.strokeStyle = '#ffe9c2'; g.lineWidth = 5; g.beginPath();
+        g.moveTo(px + 145, y - dy); g.lineTo(x - 180, y - dy); g.lineTo(x - 180, y + dy); g.lineTo(px + 145, y + dy); g.moveTo(x - 180, y); g.lineTo(x - 145, y); g.stroke();
+      }
+      v.rr(x - 145, y - 53, 290, 106, 15, m.id === current ? '#ffe45e' : '#fff3d6');
+      m.players.forEach((p, s) => {
+        const yy = y - 26 + s * 52;
+        g.save(); g.translate(x - 112, yy); g.scale(0.36, 0.36);
+        shape(g, 0, 0, 1); g.fillStyle = SIDE[s].kite[0]; g.fill(); g.save(); g.clip(); pattern(g, SIDE[s].pattern, 45); g.restore(); shape(g, 0, 0, 1); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); g.restore();
+        v.txt(p ? p.name + ' #' + (p.id + 1) : '---', x + 12, yy, 36, p && m.winner && p.id === m.winner.id ? '#b22935' : INK, 'center', 0);
+      });
+    }));
+    v.txt('NEXT MATCH SOON', W / 2, 835, 34, '#fff');
+  };
+  v.shade = a => { g.fillStyle = `rgba(42,16,64,${a})`; g.fillRect(-v.OX, -v.OY, v.VW, v.VH); };
+  v.flash = a => { if (a > 0 && !v.contrast && !v.reduceMotion) { g.fillStyle = `rgba(255,250,220,${a})`; g.fillRect(-v.OX, -v.OY, v.VW, v.VH); } };
+  return v;
+}
+
+function pattern(g, kind, size) {
+  g.fillStyle = g.strokeStyle = '#fff8d8';
+  if (kind === 'stripes') {
+    g.lineWidth = 8; g.beginPath();
+    for (let x = -size * 2; x <= size * 2; x += 22) { g.moveTo(x - size, -size); g.lineTo(x + size, size); }
+    g.stroke();
+  } else {
+    for (let y = -size; y <= size; y += 22) for (let x = -size; x <= size; x += 22) { g.beginPath(); g.arc(x, y, 5, 0, TAU); g.fill(); }
+  }
+}
+
+function threadMarks(g, points, kind) {
+  g.fillStyle = g.strokeStyle = INK; g.lineWidth = 3; g.lineCap = 'round';
+  let next = 8;
+  for (let i = 1; i < points.length; i++) {
+    const [x, y] = points[i - 1], dx = points[i][0] - x, dy = points[i][1] - y, len = Math.hypot(dx, dy);
+    for (; next < len; next += 20) {
+      const px = x + dx * next / len, py = y + dy * next / len;
+      g.beginPath();
+      if (kind === 'stripes') { g.moveTo(px - dy / len * 5, py + dx / len * 5); g.lineTo(px + dy / len * 5, py - dx / len * 5); g.stroke(); }
+      else { g.arc(px, py, 3, 0, TAU); g.fill(); }
+    }
+    next -= len;
+  }
+}
+
+function shape(g, x, y, b) {
+  g.beginPath(); g.moveTo(x, y - 37);
+  g.quadraticCurveTo(x + 14 * b, y - 16, x + 32 * b, y - 1); g.quadraticCurveTo(x + 14 * b, y + 17, x, y + 36);
+  g.quadraticCurveTo(x - 14 * b, y + 17, x - 32 * b, y - 1); g.quadraticCurveTo(x - 14 * b, y - 16, x, y - 37); g.closePath();
+}
+
+// The sky and the city, painted once per resize.
+function paint(v) {
+  const b = document.createElement('canvas'); b.width = Math.ceil(v.VW * v.S); b.height = Math.ceil(v.VH * v.S);
+  const x = b.getContext('2d'), r = rng(7), VW = v.VW, VH = v.VH, base = v.OY + H; // base: bottom of the field
+  x.scale(v.S, v.S);
+  const s = x.createLinearGradient(0, 0, 0, VH);
+  [[0, '#3a1c63'], [0.22, '#7b2d7a'], [0.45, '#d9486b'], [0.66, '#ff8a4c'], [0.84, '#ffc968'], [1, '#ffe3a0']].forEach(k => s.addColorStop(...k));
+  x.fillStyle = s; x.fillRect(0, 0, VW, VH);
+  const sx = VW * 0.5, sy = base - H * 0.3, sg = x.createRadialGradient(sx, sy, 10, sx, sy, 420);
+  sg.addColorStop(0, 'rgba(255,250,214,1)'); sg.addColorStop(0.12, 'rgba(255,240,180,.95)'); sg.addColorStop(0.16, 'rgba(255,214,120,.5)'); sg.addColorStop(1, 'rgba(255,190,90,0)');
+  x.fillStyle = sg; x.fillRect(0, 0, VW, VH);
+  for (let i = 0; i < 12; i++) {
+    const cy = base - H + H * (0.1 + 0.5 * r()), cx = VW * r(), w = 140 + 220 * r();
+    for (let k = 0; k < 16; k++) {
+      const a = r() * TAU, q = r();
+      x.fillStyle = `rgba(255,${200 + 30 * r() | 0},${170 + 50 * r() | 0},${0.035 + 0.03 * r()})`;
+      x.beginPath(); x.ellipse(cx + Math.cos(a) * w * q, cy + Math.sin(a) * 13 * q, w * (0.22 + 0.3 * r()), 8 + 11 * r(), 0, 0, TAU); x.fill();
+    }
+  }
+  for (let i = 0; i < 46; i++) { // far-away kites over other rooftops
+    const kx = VW * r(), ky = base - H + H * (0.06 + 0.55 * r()), z = 3 + 6 * r() * r();
+    x.save(); x.translate(kx, ky); x.rotate(r() * 1.2 - 0.6); x.globalAlpha = 0.3 + 0.3 * r(); x.fillStyle = CROWD[r() * 5 | 0][0];
+    x.beginPath(); x.moveTo(0, -z * 1.2); x.lineTo(z, 0); x.lineTo(0, z * 1.2); x.lineTo(-z, 0); x.fill(); x.restore();
+  }
+  const row = (lift, hh, col, win, n) => {
+    let px = -20;
+    while (px < VW + 20) {
+      const w = 40 + 74 * r() * n, h = hh * (0.55 + 0.75 * r()), y = base - lift - h;
+      x.fillStyle = col; x.fillRect(px, y, w, VH); x.fillRect(px - 2, y - 4, w + 4, 5);
+      const k = r();
+      if (k < 0.3) { x.fillRect(px + w * 0.3, y - 28, 3, 28); x.fillRect(px + w * 0.3 - 9, y - 26, 21, 2); x.fillRect(px + w * 0.3 - 6, y - 20, 15, 2); }
+      else if (k < 0.55) { x.fillRect(px + w * 0.55, y - 16, 18, 14); x.fillRect(px + w * 0.55 + 1, y - 19, 16, 4); }
+      else if (k < 0.7) { x.beginPath(); x.arc(px + w * 0.5, y - 3, 11, Math.PI, 0); x.fill(); x.fillRect(px + w * 0.5 - 1, y - 24, 2, 12); }
+      if (win) for (let a = px + 8; a < px + w - 10; a += 14) for (let c = y + 12; c < base - lift + 60; c += 20)
+        if (r() < 0.42) { x.fillStyle = `rgba(255,${196 + 40 * r() | 0},110,${0.35 + 0.5 * r()})`; x.fillRect(a, c, 6, 9); }
+      x.fillStyle = col;
+      if (r() < 0.7 && w > 50) for (let p = 0; p < 1 + (r() * 3 | 0); p++) person(x, px + 10 + (w - 20) * r(), y - 4, 9 + 3 * r(), col, r() < 0.5);
+      px += w + r() * 5;
+    }
+  };
+  row(150, 70, '#b4506a', 0, 1); row(110, 84, '#74305f', 1, 1); row(76, 80, '#3b1a45', 1, 1.2);
+  // the two players' terraces
+  x.fillStyle = '#1d0d2b'; x.fillRect(0, base - 70, VW, VH);
+  for (let i = 0; i < VW; i += 18) x.fillRect(i, base - 86, 7, 20);
+  x.fillRect(0, base - 90, VW, 6);
+  for (let i = 0; i < 26; i++) { // festival bunting
+    const c = CROWD[i % 5], fx = i * VW / 25, fy = base - 86;
+    x.fillStyle = c[i % 2]; x.beginPath(); x.moveTo(fx - 8, fy); x.lineTo(fx + 8, fy); x.lineTo(fx, fy + 14); x.fill();
+  }
+  return b;
+}
+
+function person(x, px, y, z, col, up) {
+  x.fillStyle = col; x.beginPath(); x.arc(px, y - z * 1.75, z * 0.36, 0, TAU); x.fill(); x.fillRect(px - z * 0.3, y - z * 1.4, z * 0.6, z * 1.4);
+  x.strokeStyle = col; x.lineWidth = z * 0.22; x.lineCap = 'round'; x.beginPath();
+  x.moveTo(px, y - z * 1.2); x.lineTo(px + z * 0.7, y - z * (up ? 2.1 : 1)); x.moveTo(px, y - z * 1.2); x.lineTo(px - z * 0.7, y - z * (up ? 1.9 : 0.8)); x.stroke();
+}
+
+return { makeView, SIDE };
+})();
+bundled["input.js"] = (() => {
+// Two players, one button each. Works with a keyboard, arcade buttons wired as keys,
+// gamepads, or a touch screen split down the middle.
+const KEYS = [
+  ['KeyA', 'KeyS', 'KeyZ', 'KeyQ', 'ShiftLeft', 'ControlLeft', 'ArrowLeft'],
+  ['KeyL', 'KeyK', 'KeyM', 'KeyP', 'ShiftRight', 'ControlRight', 'ArrowRight', 'Enter']
+];
+const PAD_LEFT = [4, 6, 12, 13, 14, 15, 8, 10]; // shoulder, trigger, d-pad, select, left stick
+const PAD_RIGHT = [0, 1, 2, 3, 5, 7, 9, 11];     // face buttons, shoulder, trigger, start, right stick
+
+function makeInput(target, width) {
+  const keys = [new Set(), new Set()], touch = new Map(), down = [false, false], since = [0, 0], fresh = [false, false];
+  let any = 0;
+  const side = code => KEYS[0].includes(code) ? 0 : KEYS[1].includes(code) ? 1 : -1;
+  addEventListener('keydown', e => {
+    const s = side(e.code);
+    if (s < 0 || e.ctrlKey && e.shiftKey) return;
+    e.preventDefault(); keys[s].add(e.code);
+  });
+  addEventListener('keyup', e => { const s = side(e.code); if (s >= 0) keys[s].delete(e.code); });
+  addEventListener('blur', () => { keys[0].clear(); keys[1].clear(); touch.clear(); });
+  const pos = e => (e.clientX / width()) < 0.5 ? 0 : 1;
+  target.addEventListener('pointerdown', e => { e.preventDefault(); touch.set(e.pointerId, pos(e)); });
+  const lift = e => touch.delete(e.pointerId);
+  addEventListener('pointerup', lift); addEventListener('pointercancel', lift);
+  addEventListener('contextmenu', e => e.preventDefault());
+
+  function pads() {
+    const out = [false, false];
+    const list = [...(navigator.getGamepads ? navigator.getGamepads() : [])].filter(Boolean);
+    const pressed = (p, i) => p.buttons[i] && (p.buttons[i].pressed || p.buttons[i].value > 0.4);
+    if (list.length >= 2) {
+      out[0] = list[0].buttons.some((_, i) => pressed(list[0], i));
+      out[1] = list[1].buttons.some((_, i) => pressed(list[1], i));
+    } else if (list.length === 1) {
+      out[0] = PAD_LEFT.some(i => pressed(list[0], i));
+      out[1] = PAD_RIGHT.some(i => pressed(list[0], i));
+    }
+    return out;
+  }
+
+  return {
+    down, fresh, since, keys,
+    // Call once a frame. fresh[s] is true on the frame a button goes down.
+    poll(now) {
+      const p = pads();
+      for (let s = 0; s < 2; s++) {
+        const d = keys[s].size > 0 || p[s] || [...touch.values()].includes(s);
+        fresh[s] = d && !down[s];
+        if (d !== down[s]) since[s] = now;
+        down[s] = d;
+        if (d) any = now;
+      }
+    },
+    idleFor: now => (now - any) / 1000,
+    held: (s, now) => down[s] ? (now - since[s]) / 1000 : 0
+  };
+}
+
+return { makeInput };
+})();
+bundled["audio.js"] = (() => {
+// Every sound is made here with Web Audio: wind, string hiss, a dhol beat. No sound files.
+let A = null, wind, windGain, on = true;
+
+function start() {
+  if (A || !on) { if (A && A.state === 'suspended') A.resume(); return; }
+  try {
+    A = new (window.AudioContext || window.webkitAudioContext)();
+    const n = A.createBuffer(1, A.sampleRate * 2, A.sampleRate), d = n.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    A.noise = n;
+    const s = A.createBufferSource(); s.buffer = n; s.loop = true;
+    wind = A.createBiquadFilter(); wind.type = 'bandpass'; wind.frequency.value = 420; wind.Q.value = 0.7;
+    windGain = A.createGain(); windGain.gain.value = 0.03;
+    s.connect(wind).connect(windGain).connect(A.destination); s.start();
+  } catch { A = null; }
+}
+
+function setOn(v) { on = v; if (A) v ? A.resume() : A.suspend(); }
+
+function tone(f, t, v, type = 'triangle', to = f) {
+  if (!A || !on) return;
+  const o = A.createOscillator(), q = A.createGain(), n = A.currentTime;
+  o.type = type; o.frequency.setValueAtTime(f, n); o.frequency.exponentialRampToValueAtTime(Math.max(20, to), n + t);
+  q.gain.setValueAtTime(v, n); q.gain.exponentialRampToValueAtTime(0.0001, n + t);
+  o.connect(q).connect(A.destination); o.start(); o.stop(n + t);
+}
+
+function hiss(t, v, f, to = f) {
+  if (!A || !on) return;
+  const s = A.createBufferSource(), b = A.createBiquadFilter(), q = A.createGain(), n = A.currentTime;
+  s.buffer = A.noise; b.type = 'bandpass'; b.Q.value = 1.2;
+  b.frequency.setValueAtTime(f, n); b.frequency.exponentialRampToValueAtTime(to, n + t);
+  q.gain.setValueAtTime(v, n); q.gain.exponentialRampToValueAtTime(0.0001, n + t);
+  s.connect(b).connect(q).connect(A.destination); s.start(n, Math.random()); s.stop(n + t);
+}
+
+function dhol(i) {
+  if (i % 4 === 0 || i % 8 === 3 || i % 8 === 6) tone(105, 0.2, 0.16, 'sine', 52);
+  if (i % 2 === 1 || i % 8 === 4) hiss(0.06, 0.07, 1900);
+}
+
+// Wind rises while anyone pulls.
+function windTo(level, dt) {
+  if (!A) return;
+  windGain.gain.value += (0.03 + 0.08 * level - windGain.gain.value) * Math.min(1, dt * 8);
+  wind.frequency.value += (380 + 520 * level - wind.frequency.value) * Math.min(1, dt * 6);
+}
+
+const cut = () => { tone(880, 0.35, 0.2, 'sawtooth', 180); hiss(0.9, 0.22, 700, 2100); hiss(1.2, 0.14, 1100, 600); setTimeout(() => hiss(0.8, 0.12, 900, 1500), 160); };
+const saw = a => hiss(0.05, 0.05 + 0.05 * a, 2600 + 900 * a, 1400);
+const blip = (f = 660) => tone(f, 0.12, 0.12);
+const fanfare = () => [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => tone(f, 0.3, 0.13), i * 120));
+
+return { start, setOn, tone, hiss, dhol, windTo, cut, saw, blip, fanfare };
+})();
+bundled["board.js"] = (() => {
+// Leaderboards, booth settings and the match log. Everything stays on the booth machine
+// (localStorage); nothing personal is stored, only three letters a player chooses.
+const SIZE = 8;
+const DEFAULTS = { firstTo: 3, cpu: 0.5, sound: true, idle: 30, bracket: 0, highContrast: false };
+
+function open(store = globalThis.localStorage) {
+  const get = (k, d) => { try { const v = store.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+  const put = (k, v) => { try { store.setItem(k, JSON.stringify(v)); } catch { /* full or private mode: play on */ } };
+  return {
+    king: get('rd_king', []),   // longest winner-stays streaks in two-player play
+    solo: get('rd_solo', []),   // most computer kites cut in a row
+    log: get('rd_log', []),
+    set: Object.assign({}, DEFAULTS, get('rd_set', {})),
+    save() { put('rd_king', this.king); put('rd_solo', this.solo); put('rd_log', this.log.slice(-3000)); put('rd_set', this.set); },
+    wipe() { this.king = []; this.solo = []; this.log = []; this.save(); }
+  };
+}
+
+const qualifies = (list, score) => score > 0 && (list.length < SIZE || score > list[list.length - 1].score);
+
+function insert(list, name, score, at = Date.now()) {
+  list.push({ name, score, at });
+  list.sort((a, b) => b.score - a.score || a.at - b.at);
+  list.length = Math.min(list.length, SIZE);
+  return list.findIndex(e => e.at === at && e.name === name);
+}
+
+// Numbers a booth team cares about: how many people played, how long a turn takes.
+function stats(log, now = Date.now()) {
+  const day = new Date(now).toDateString(), today = log.filter(m => new Date(m.at).toDateString() === day);
+  const duel = m => m.mode === 'duel' || m.mode === 'bracket';
+  const players = today.reduce((s, m) => s + (duel(m) ? 2 : 1), 0);
+  const secs = today.reduce((s, m) => s + m.secs, 0);
+  const first = today.length ? today[0].at : now, hours = Math.max((now - first) / 3.6e6, 1 / 60);
+  return {
+    matches: today.length, players,
+    avg: today.length ? secs / today.length : 0,
+    perHour: today.length ? today.length / Math.max(hours, 1) : 0,
+    duels: today.filter(duel).length
+  };
+}
+
+function csv(log) {
+  const rows = [['time', 'mode', 'seconds', 'winner', 'score', 'streak']];
+  for (const m of log) rows.push([new Date(m.at).toISOString(), m.mode, m.secs.toFixed(1), m.winner, m.score, m.streak ?? '']);
+  return rows.map(r => r.join(',')).join('\n') + '\n';
+}
+
+// One-button name entry: a tap moves to the next letter, a long press keeps it.
+const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+function initials() {
+  return {
+    name: '', i: 0, done: false,
+    tap() { if (!this.done) this.i = (this.i + 1) % LETTERS.length; },
+    keep() { if (this.done) return; this.name += LETTERS[this.i]; this.i = 0; if (this.name.length === 3) this.done = true; },
+    finish() { while (!this.done) this.keep(); }
+  };
+}
+
+return { open, qualifies, insert, stats, csv, initials, LETTERS, SIZE };
+})();
+bundled["bracket.js"] = (() => {
+// A single-elimination draw. Player and match IDs are local to this bracket.
+function createBracket(names, random = Math.random) {
+  if (!Array.isArray(names) || (names.length !== 4 && names.length !== 8)) throw new RangeError('need 4 or 8 players');
+  for (const name of names) if (typeof name !== 'string' || name.length < 1 || name.length > 3 || /[^A-Za-z]/.test(name)) throw new TypeError('names must be 1 to 3 letters');
+  if (typeof random !== 'function') throw new TypeError('random must be a function');
+
+  const players = names.map((name, id) => ({ id, name }));
+  for (let i = players.length - 1; i > 0; i--) {
+    const r = random();
+    if (typeof r !== 'number' || !Number.isFinite(r) || r < 0 || r >= 1) throw new RangeError('random must return a number from 0 to less than 1');
+    const j = Math.floor(r * (i + 1));
+    [players[i], players[j]] = [players[j], players[i]];
+  }
+
+  const rounds = []; let id = 0;
+  for (let count = players.length / 2; count >= 1; count /= 2) {
+    rounds.push(Array.from({ length: count }, (_, index) => ({
+      id: id++, round: rounds.length + 1, index, players: [null, null], winner: null, walkover: false
+    })));
+  }
+  rounds[0].forEach((m, i) => { m.players = players.slice(i * 2, i * 2 + 2); });
+
+  const copyPlayer = p => p && { ...p };
+  const copyMatch = m => ({ id: m.id, round: m.round, players: m.players.map(copyPlayer) });
+  const next = () => rounds.flat().find(m => !m.winner && m.players.every(Boolean)) || null;
+  const finish = (matchId, winnerId, walkover) => {
+    const m = next();
+    if (!m || m.id !== matchId) throw new RangeError('not the next match');
+    const winner = m.players.find(p => p.id === winnerId);
+    if (!winner) throw new RangeError('winner is not in this match');
+    m.winner = winner; m.walkover = walkover;
+    const nextRound = rounds[m.round];
+    if (nextRound) nextRound[m.index >> 1].players[m.index % 2] = winner;
+    return { ...copyMatch(m), winner: copyPlayer(winner), walkover };
+  };
+  return {
+    nextMatch() { const m = next(); return m ? copyMatch(m) : null; },
+    rounds() { return rounds.map(round => round.map(m => ({ ...copyMatch(m), winner: copyPlayer(m.winner), walkover: m.walkover }))); },
+    recordResult(matchId, winnerId) { return finish(matchId, winnerId, false); },
+    walkover(matchId, winnerId) { return finish(matchId, winnerId, true); },
+    champion() { return copyPlayer(rounds[rounds.length - 1][0].winner); }
+  };
+}
+return { createBracket };
+})();
+bundled["replay.js"] = (() => {
+// A short, anonymous record of one round. Time is in seconds, positions in sim pixels.
+const { line } = bundled["sim.js"];
+const { cl, mix, wrap } = bundled["util.js"];
+const RATE = 30, SECONDS = 5, LIMIT = RATE * SECONDS;
+const KEY = 'rd_replay', EPS = 1e-8;
+
+const snapshot = r => ({
+  t: r.t,
+  k: r.k.map(k => ({
+    side: k.side, x: k.x, y: k.y, a: k.a, z: k.z, hold: k.hold, hp: k.hp,
+    cut: k.cut, cutAt: k.cutAt ? [...k.cutAt] : null,
+    tail: k.tail.map(p => [...p]), string: line(k)
+  })),
+  cross: r.cross ? [r.cross.x, r.cross.y] : null,
+  over: r.over ? { loser: r.over.loser, winner: r.over.winner, t: r.over.t, x: r.over.x, y: r.over.y } : null
+});
+
+function blend(a, b, t) {
+  t = cl(t, 0, 1);
+  if (!t) return a;
+  if (t === 1) return b;
+  const point = (p, q) => [mix(p[0], q[0], t), mix(p[1], q[1], t)];
+  const points = (p, q) => p.map((v, i) => q[i] ? point(v, q[i]) : v);
+  return {
+    ...a, t: mix(a.t, b.t, t),
+    k: a.k.map((k, i) => {
+      const n = b.k[i], sameCut = !!k.cut === !!n.cut;
+      return {
+        ...k, x: mix(k.x, n.x, t), y: mix(k.y, n.y, t), a: k.a + wrap(n.a - k.a) * t,
+        z: mix(k.z, n.z, t), hp: mix(k.hp, n.hp, t), cut: sameCut ? mix(k.cut, n.cut, t) : k.cut,
+        tail: points(k.tail, n.tail), string: sameCut ? points(k.string, n.string) : k.string
+      };
+    })
+  };
+}
+
+function createRecorder() {
+  const frames = [];
+  let start = null, next = 0, last = -Infinity, cut = false;
+  return {
+    record(r) {
+      if (!Number.isFinite(r.t) || r.t < 0 || r.t < last) throw new RangeError('round time must not go backwards');
+      const isCut = !!r.over || r.k.some(k => !!k.cut), event = isCut && !cut;
+      if (start === null) { start = r.t; next = start; }
+      if (r.t + EPS >= next || event) {
+        const frame = snapshot(r);
+        if (frames.length && frames[frames.length - 1].t === r.t) frames.pop();
+        frames.push(frame);
+        while (frames.length > LIMIT || frames[0].t < r.t - SECONDS - EPS) frames.shift();
+        if (r.t + EPS >= next) next = start + (Math.floor((r.t - start + EPS) * RATE) + 1) / RATE;
+      }
+      last = r.t; cut = isCut;
+    },
+    frames() { return JSON.parse(JSON.stringify(frames)); }
+  };
+}
+
+// Bigger is more dramatic. Cap long crossings and rounds so they do not dominate.
+function drama(winnerHp, sawSeconds, roundSeconds) {
+  if (![winnerHp, sawSeconds, roundSeconds].every(Number.isFinite) || winnerHp < 0 || winnerHp > 1 || sawSeconds < 0 || roundSeconds < 0) throw new RangeError('invalid drama inputs');
+  return (1 - winnerHp) * 100 + Math.min(sawSeconds, 10) * 10 + Math.min(roundSeconds, 60);
+}
+
+// Copy only the numeric drawing data; never persist arbitrary fields from callers.
+const num = n => { if (!Number.isFinite(n)) throw new TypeError('invalid replay'); return n; };
+const point = p => { if (!Array.isArray(p) || p.length !== 2) throw new TypeError('invalid replay'); return Array.from(p, num); };
+const points = (p, max, exact = false) => {
+  if (!Array.isArray(p) || (exact ? p.length !== max : p.length > max)) throw new TypeError('invalid replay');
+  return Array.from(p, point);
+};
+const kite = (k, side) => {
+  if (!k || k.side !== side || typeof k.hold !== 'boolean') throw new TypeError('invalid replay');
+  return {
+    side, x: num(k.x), y: num(k.y), a: num(k.a), z: num(k.z), hold: k.hold, hp: num(k.hp),
+    cut: num(k.cut), cutAt: k.cutAt === null ? null : point(k.cutAt),
+    tail: points(k.tail, 15), string: points(k.string, 5, true)
+  };
+};
+const copyFrames = frames => {
+  if (!Array.isArray(frames) || !frames.length || frames.length > LIMIT) throw new TypeError('invalid replay');
+  const copy = Array.from(frames, f => {
+    if (!f || !Array.isArray(f.k) || f.k.length !== 2) throw new TypeError('invalid replay');
+    let over = null;
+    if (f.over !== null) {
+      const o = f.over;
+      if (!o || ![0, 1].includes(o.winner) || o.loser !== 1 - o.winner) throw new TypeError('invalid replay');
+      over = { loser: o.loser, winner: o.winner, t: num(o.t), x: num(o.x), y: num(o.y) };
+    }
+    return { t: num(f.t), k: Array.from(f.k, kite), cross: f.cross === null ? null : point(f.cross), over };
+  });
+  if (copy[0].t < 0 || copy[copy.length - 1].t - copy[0].t > SECONDS + EPS || copy.some((f, i) => i && f.t <= copy[i - 1].t)) throw new TypeError('invalid replay');
+  return copy;
+};
+const localDay = now => {
+  const d = new Date(now);
+  if (!Number.isFinite(d.getTime())) throw new RangeError('invalid date');
+  return d.toDateString();
+};
+const read = (store, day) => {
+  const raw = store.getItem(KEY);
+  if (raw === null) return null;
+  try {
+    const best = JSON.parse(raw);
+    if (!best || best.day !== day || !Number.isFinite(best.at) || localDay(best.at) !== day || !Number.isFinite(best.score) || best.score < 0) return null;
+    return { at: best.at, score: best.score, frames: copyFrames(best.frames) };
+  } catch { return null; }
+};
+
+function loadBest(store = globalThis.localStorage, now = Date.now()) {
+  try { return read(store, localDay(now)); } catch { return null; }
+}
+
+function saveBest(frames, score, store = globalThis.localStorage, now = Date.now()) {
+  try {
+    if (!Number.isFinite(score) || score < 0) return false;
+    const day = localDay(now), clean = copyFrames(frames), best = read(store, day);
+    if (best && best.score >= score) return false;
+    store.setItem(KEY, JSON.stringify({ day, at: now, score, frames: clean }));
+    return true;
+  } catch { return false; }
+}
+
+function clearBest(store = globalThis.localStorage) {
+  try { store.setItem(KEY, 'null'); } catch { /* full or private mode: play on */ }
+}
+return { createRecorder, drama, loadBest, saveBest, clearBest, blend };
+})();
+bundled["main.js"] = (() => {
+// Rooftop Duel: the booth loop. Attract demo -> join -> duel or solo ladder -> result
+// -> winner stays on -> name entry -> back to the demo.
+const { cl, rng } = bundled["util.js"];
+const { W, H, K, makeRound, stepRound, brain } = bundled["sim.js"];
+const { makeView, SIDE } = bundled["render.js"];
+const { makeInput } = bundled["input.js"];
+const sfx = bundled["audio.js"];
+const { open, qualifies, insert, stats, csv, initials, LETTERS, SIZE } = bundled["board.js"];
+const { createBracket } = bundled["bracket.js"];
+const { createRecorder, drama, loadBest, saveBest, clearBest, blend } = bundled["replay.js"];
+const C = document.getElementById('c'), Q = new URLSearchParams(location.search);
+const v = makeView(C), io = makeInput(C, () => innerWidth), db = open(), demo = Q.get('demo');
+const motion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+if (demo) db.save = () => {}; // recording a demo never touches the booth's boards
+const DT = 1 / 90, R = rng(+Q.get('seed') || Date.now() % 1e9);
+addEventListener('resize', v.size);
+
+const st = {
+  mode: 'attract', kind: 'demo', r: null, score: [0, 0], human: [false, false], cpu: [0.75, 0.75],
+  pause: 0, t: 0, matchT: 0, roundNo: 0, champ: null, solo: null, entry: null, after: null,
+  shake: 0, slow: 0, flash: 0, fz: null, beat: 0, beatT: 0, op: Q.has('op'), wipeArm: 0, taught: [0, 0], boardFlip: 0, sawT: 0, tourney: null,
+  recording: null, crossing: 0, showIn: 30, clip: null, clipT: 0
+};
+
+function newRound() {
+  st.r = makeRound({ seed: R() * 1e6 | 0, clock: st.r ? st.r.clock : 0 });
+  st.roundNo++; st.pause = 0; st.gustSaid = false;
+  st.recording = !demo && st.human.every(Boolean) ? createRecorder() : null; st.crossing = 0;
+  if (st.recording) st.recording.record(st.r);
+}
+
+function startMatch(kind, human, cpu) {
+  Object.assign(st, { mode: 'play', kind, human, cpu, score: [0, 0], matchT: 0, roundNo: 0, taught: [0, 0] });
+  st.r = null; newRound();
+  if (kind !== 'demo') { v.say(kind === 'solo' ? 'CUT AS MANY AS YOU CAN' : 'FIRST TO ' + db.set.firstTo, W / 2, H * 0.3, 54, '#fff', 1.8); sfx.blip(520); }
+}
+
+function attract() { st.mode = 'attract'; st.solo = null; startMatch('demo', [false, false], [0.78, 0.72]); st.mode = 'attract'; st.showIn = 30; st.clip = null; }
+
+function soloStart(side) {
+  st.solo = { side, cut: 0, lives: 2 };
+  const cpu = [0, 0]; cpu[1 - side] = db.set.cpu;
+  const human = [false, false]; human[side] = true;
+  startMatch('solo', human, cpu);
+}
+
+// ---------- results
+function roundOver(ev) {
+  const { winner, loser } = ev;
+  if (st.recording) {
+    saveBest(st.recording.frames(), drama(cl(st.r.k[winner].hp, 0, 1), st.crossing, ev.t));
+    st.recording = null;
+  }
+  st.slow = 0.45; st.fz = { x: ev.x, y: ev.y }; st.shake = 14; st.flash = 0.35;
+  v.bits(ev.x, ev.y, 46, [...SIDE[loser].kite, '#fff']);
+  if (st.kind !== 'demo') {
+    v.say('KAI PO CHE!', W / 2, H * 0.3, 92, '#ffe45e', 1.6);
+    v.say(SIDE[winner].name + ' CUTS ' + SIDE[loser].name, W / 2, H * 0.3 + 78, 40, SIDE[winner].ui, 1.6);
+  }
+  sfx.cut(); if (navigator.vibrate && st.kind !== 'demo') navigator.vibrate(50);
+  st.matchT += ev.t;
+  if (st.kind === 'solo') {
+    const s = st.solo;
+    if (winner === s.side) { s.cut++; st.cpu[1 - s.side] = cl(db.set.cpu + 0.07 * s.cut, 0, 0.97); }
+    else s.lives--;
+  } else st.score[winner]++;
+  st.pause = K.roundPause; st.mode = 'between';
+}
+
+function afterPause() {
+  if (st.kind === 'demo') { st.mode = 'attract'; if (st.score[0] >= 3 || st.score[1] >= 3) st.score = [0, 0]; newRound(); return; }
+  if (st.kind === 'solo') {
+    if (st.solo.lives > 0) { st.mode = 'play'; newRound(); return; }
+    finish({ mode: 'solo', winner: SIDE[1 - st.solo.side].name, score: st.solo.cut });
+    return queueEntry(st.solo.side, 'solo', st.solo.cut, attract);
+  }
+  const ft = db.set.firstTo;
+  if (st.score[0] < ft && st.score[1] < ft) { st.mode = 'play'; newRound(); return; }
+  if (st.kind === 'bracket') return bracketWin(st.score[0] > st.score[1] ? 0 : 1, false);
+  const w = st.score[0] > st.score[1] ? 0 : 1, l = 1 - w, old = st.champ;
+  let ended = null;
+  if (old && old.side === w) old.streak++;
+  else { if (old) ended = { side: old.side, streak: old.streak }; st.champ = { side: w, streak: 1 }; }
+  finish({ mode: 'duel', winner: SIDE[w].name, score: st.score.join('-'), streak: st.champ.streak });
+  sfx.fanfare();
+  st.mode = 'result'; st.pause = 3; st.won = w;
+  st.after = demo ? () => { startMatch('duel', [false, false], [0.86, 0.8]); }
+    : () => ended ? queueEntry(ended.side, 'king', ended.streak, stay) : stay();
+  void l;
+}
+
+function stay() { st.mode = 'stay'; st.pause = 15; }
+function reignEnds() { const c = st.champ; st.champ = null; queueEntry(c.side, 'king', c.streak, attract); }
+
+function finish(rec) { db.log.push(Object.assign({ at: Date.now(), secs: st.matchT + st.roundNo * K.roundPause }, rec)); db.save(); }
+
+function queueEntry(side, list, score, then) {
+  if (!qualifies(db[list], score)) return then();
+  st.entry = { side, list, score, ini: initials(), then, t: 25, used: true, wasDown: true, shown: -1 };
+  st.mode = 'entry';
+}
+
+// ---------- bracket queue and matches
+const bracketOn = () => !demo && (st.tourney || db.set.bracket === 4 || db.set.bracket === 8);
+const playerLabel = p => p.name + ' #' + (p.id + 1);
+
+function bracketJoin(side) {
+  if (!st.tourney) st.tourney = { size: db.set.bracket, names: [], draw: null, match: null };
+  st.entry = { side, list: 'bracket', ini: initials(), t: 25, used: true, wasDown: true };
+  st.mode = 'entry'; sfx.blip();
+}
+
+function bracketCancel() { st.tourney = null; st.entry = null; attract(); }
+
+function bracketDraw() {
+  st.tourney.draw = createBracket(st.tourney.names, R);
+  bracketShow();
+}
+
+function bracketShow() {
+  st.tourney.match = st.tourney.draw.nextMatch();
+  st.mode = 'bracket'; st.pause = 5; st.r = null; st.human = [false, false];
+}
+
+function bracketReady() {
+  st.tourney.ready = [false, false]; st.tourney.emptyWaits = 0; st.pause = 20; st.mode = 'bracketReady';
+}
+
+function bracketWin(side, walkover) {
+  const b = st.tourney, p = b.match.players[side];
+  if (walkover) {
+    b.draw.walkover(b.match.id, p.id);
+    db.log.push({ at: Date.now(), mode: 'bracket', secs: 20, winner: p.name, score: 'W/O' }); db.save();
+  } else {
+    b.draw.recordResult(b.match.id, p.id);
+    finish({ mode: 'bracket', winner: p.name, score: st.score.join('-') });
+  }
+  st.won = side; st.mode = 'bracketResult'; st.pause = 3; st.walkover = walkover; sfx.fanfare();
+}
+
+function bracketNext() {
+  if (st.tourney.draw.champion()) { st.mode = 'bracketChampion'; st.pause = 8; }
+  else bracketShow();
+}
+
+// ---------- the frame
+let last = 0;
+function tick(now) {
+  let dt = cl((now - last) / 1000, 0, 0.05); last = now;
+  if (document.hidden) dt = 0;
+  if (st.tourney && !st.tourney.draw && io.idleFor(now) >= 180) bracketCancel();
+  io.poll(now);
+  const real = dt;
+  if (st.slow > 0) { st.slow -= real; dt *= 0.3; }
+  st.shake = Math.max(0, st.shake - real * 34); st.flash = Math.max(0, st.flash - real * 1.6);
+  if (!st.op) control(real, now);
+  if (st.r && st.mode !== 'replay') {
+    let k = dt;
+    while (k > 0) {
+      const q = Math.min(k, DT);
+      for (let s = 0; s < 2; s++) {
+        const kite = st.r.k[s];
+        if (st.human[s] && st.mode === 'play') kite.hold = io.down[s] && !kite.cut;
+        else brain(kite, q, st.r.k[1 - s], R, st.cpu[s] || 0.75);
+      }
+      const ev = stepRound(st.r, q);
+      if (st.recording && st.mode === 'play') {
+        st.crossing = st.r.cross && st.r.k.some(k => k.saw > 0) ? st.crossing + q : 0;
+        st.recording.record(st.r);
+      }
+      if (ev && (st.mode === 'play' || st.mode === 'attract')) roundOver(ev);
+      k -= q;
+    }
+    const p = st.r.cross;
+    if (p && !st.r.over) {
+      const [a, b] = st.r.k;
+      if (Math.random() < real * 60) v.spark(p, a.saw > b.saw);
+      st.shake = Math.max(st.shake, 1.6);
+      st.sawT -= real; if (st.sawT < 0) { st.sawT = 0.045; sfx.saw(Math.max(a.saw, b.saw)); }
+    }
+    sfx.windTo(st.r.k.some(k => k.hold && !k.cut) ? 1 : 0, real);
+    if (st.mode === 'play' && st.kind !== 'demo') { st.beatT += real; if (st.beatT > 0.165) { st.beatT = 0; sfx.dhol(st.beat++); } }
+    if (st.mode === 'play' && st.r.t > K.gust && !st.gustSaid) { st.gustSaid = true; v.say('THE WIND PUSHES YOU TOGETHER', W / 2, H * 0.22, 40, '#fff', 2); }
+  } else if (st.mode === 'replay') sfx.windTo(0, real);
+  v.age(real);
+  draw(now);
+}
+const frame = now => { tick(now); requestAnimationFrame(frame); };
+
+function control(dt, now) {
+  const f = io.fresh;
+  if (f[0] || f[1]) sfx.start();
+  if (st.kind === 'demo' && st.mode === 'between' && (f[0] || f[1])) st.mode = 'attract';
+  switch (st.mode) {
+    case 'replay':
+      if (!(f[0] || f[1])) {
+        st.clipT += dt * 0.4;
+        const frames = st.clip.frames;
+        if (new Date(st.clip.at).toDateString() !== new Date().toDateString() || st.clipT > frames[frames.length - 1].t - frames[0].t + 0.6) { st.mode = 'attract'; st.clip = null; }
+        break;
+      }
+      st.clip = null;
+      // The same press joins just as it does from the title screen.
+    case 'attract':
+      if (f[0] || f[1]) {
+        if (bracketOn()) bracketJoin(f[0] ? 0 : 1);
+        else { st.mode = 'join'; st.joined = [f[0], f[1]]; st.pause = 6; sfx.blip(); }
+      } else if (!demo && (st.showIn -= dt) <= 0) {
+        st.showIn = 30; st.clip = loadBest();
+        if (st.clip) { st.clipT = 0; st.mode = 'replay'; }
+      }
+      break;
+    case 'join':
+      for (let s = 0; s < 2; s++) if (f[s] && !st.joined[s]) { st.joined[s] = true; sfx.blip(880); }
+      st.pause -= dt;
+      if (st.joined[0] && st.joined[1]) startMatch('duel', [true, true], [0, 0]);
+      else if (st.pause <= 0) soloStart(st.joined[0] ? 0 : 1);
+      break;
+    case 'between':
+      st.pause -= dt; if (st.pause <= 0) afterPause();
+      break;
+    case 'result':
+      st.pause -= dt; if (st.pause <= 0) st.after();
+      break;
+    case 'stay': {
+      const c = st.champ.side; st.pause -= dt;
+      if (f[1 - c]) startMatch('duel', [true, true], [0, 0]);
+      else if (st.pause <= 0) reignEnds();
+      break;
+    }
+    case 'entry': entry(dt, now); break;
+    case 'bracket':
+      st.pause -= dt; if (st.pause <= 0) bracketReady();
+      break;
+    case 'bracketReady': {
+      const b = st.tourney;
+      for (let s = 0; s < 2; s++) if (f[s] && !b.ready[s]) { b.ready[s] = true; sfx.blip(880); }
+      st.pause -= dt;
+      if (b.ready[0] && b.ready[1]) startMatch('bracket', [true, true], [0, 0]);
+      else if (st.pause <= 0) {
+        if (b.ready[0] || b.ready[1]) bracketWin(b.ready[0] ? 0 : 1, true);
+        else if (++b.emptyWaits >= 2) bracketCancel();
+        else st.pause = 20;
+      }
+      break;
+    }
+    case 'bracketResult':
+      st.pause -= dt; if (st.pause <= 0) bracketNext();
+      break;
+    case 'bracketChampion':
+      st.pause -= dt; if (st.pause <= 0) { st.tourney = null; attract(); }
+      break;
+    case 'board':
+      st.pause -= dt; if (st.pause <= 0) st.entry.then();
+      break;
+  }
+  if (st.mode === 'play' && st.kind !== 'demo') for (let s = 0; s < 2; s++) {
+    if (!st.human[s]) continue;
+    const k = st.r.k[s];
+    if (st.taught[s] === 0 && k.hold) st.taught[s] = 1;
+    else if (st.taught[s] === 1 && !k.hold) st.taught[s] = 2;
+    else if (st.taught[s] === 2 && k.heat && k.hold) st.taught[s] = 3;
+  }
+}
+
+function entry(dt, now) {
+  const e = st.entry, s = e.side;
+  e.t -= dt;
+  if (io.fresh[s]) e.used = false;
+  const held = io.held(s, now);
+  if (io.down[s] && held > 0.5 && !e.used) { e.ini.keep(); e.used = true; sfx.blip(990); }
+  if (!io.down[s] && e.wasDown && !e.used) { e.ini.tap(); sfx.blip(560); }
+  e.wasDown = io.down[s];
+  if (e.t <= 0) {
+    if (e.list === 'bracket' && !e.ini.name.length) { st.entry = null; attract(); return; }
+    e.ini.finish();
+  }
+  if (e.ini.done) {
+    if (e.list === 'bracket') {
+      st.tourney.names.push(e.ini.name);
+      if (st.tourney.names.length === st.tourney.size) bracketDraw();
+      else attract();
+      return;
+    }
+    e.shown = insert(db[e.list], e.ini.name, e.score); db.save();
+    st.mode = 'board'; st.pause = 4; sfx.fanfare();
+  }
+}
+
+// ---------- operator panel (Ctrl+Shift+O, or ?op in the address)
+addEventListener('keydown', e => {
+  if (e.ctrlKey && e.shiftKey && e.code === 'KeyO') { st.op = !st.op; e.preventDefault(); return; }
+  if (!st.op) return;
+  const s = db.set;
+  if (e.code === 'Digit1') s.firstTo = { 2: 3, 3: 5, 5: 2 }[s.firstTo] || 3;
+  if (e.code === 'Digit2') s.cpu = { 0.35: 0.5, 0.5: 0.65, 0.65: 0.35 }[s.cpu] || 0.5;
+  if (e.code === 'Digit3') { s.sound = !s.sound; sfx.setOn(s.sound); }
+  if (e.code === 'Digit4') s.idle = { 20: 30, 30: 60, 60: 20 }[s.idle] || 30;
+  if (e.code === 'Digit5') {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv(db.log)], { type: 'text/csv' }));
+    a.download = 'rooftop-duel-matches.csv'; a.click();
+  }
+  if (e.code === 'Digit6') { if (st.wipeArm > performance.now()) { db.wipe(); if (!demo) clearBest(); st.champ = null; if (st.tourney) bracketCancel(); else if (st.mode === 'replay') { st.mode = 'attract'; st.clip = null; } } else st.wipeArm = performance.now() + 3000; }
+  if (e.code === 'Digit7') { s.bracket = { 0: 4, 4: 8, 8: 0 }[s.bracket] ?? 0; if (!s.bracket && st.tourney) bracketCancel(); }
+  if (e.code === 'Digit8') s.highContrast = !s.highContrast;
+  if (e.code === 'KeyF') (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {});
+  if (e.code === 'Escape') st.op = false;
+  db.save();
+});
+
+// ---------- drawing
+function draw(now) {
+  const clip = st.mode === 'replay' ? st.clip : null;
+  let r = st.r;
+  if (clip) {
+    const frames = clip.frames, t = frames[0].t + st.clipT;
+    let i = 0;
+    while (i + 1 < frames.length && frames[i + 1].t <= t) i++;
+    r = i + 1 < frames.length ? blend(frames[i], frames[i + 1], (t - frames[i].t) / (frames[i + 1].t - frames[i].t)) : frames[i];
+  }
+  const z = clip ? 1 : 1 + 0.1 * cl(st.slow / 0.45, 0, 1);
+  const replayClock = clip ? Math.min(st.clipT, clip.frames[clip.frames.length - 1].t - clip.frames[0].t) : v.clock;
+  v.contrast = db.set.highContrast; v.reduceMotion = !!motion?.matches;
+  v.begin(clip ? 0 : st.shake, z, !clip && st.slow > 0 ? st.fz : null);
+  for (let s = 0; s < 2; s++) v.flyer(s, r && r.k[s].hold && !r.k[s].cut, st.mode === 'bracketChampion' ? st.won === s : !st.tourney && st.champ && st.champ.side === s && st.mode !== 'attract' && !clip, replayClock);
+  if (r) {
+    for (const k of r.k) v.string(k);
+    for (const k of r.k) v.kite(k, st.human[k.side] && st.mode === 'play' && st.taught[k.side] < 3, replayClock);
+  }
+  if (!clip) v.effects();
+  v.flat(); v.flash(clip ? 0 : st.flash);
+  const t = v.clock;
+  const bracketAttract = st.mode === 'between' && st.kind === 'demo' && bracketOn();
+  if (st.mode === 'play' || st.mode === 'between' && !bracketAttract) hud(now);
+  if (st.mode === 'attract' || bracketAttract) {
+    v.shade(0.25);
+    v.txt('KAI PO CHE!', W / 2, 150, 130, '#ffe45e');
+    v.txt('ROOFTOP DUEL', W / 2, 250, 58, '#fff');
+    v.txt('Hold your button to pull.  Let go to spin.  Cross strings and pull to cut.', W / 2, 330, 30, '#ffe9c2');
+    if (bracketOn()) {
+      const left = (st.tourney ? st.tourney.size - st.tourney.names.length : db.set.bracket);
+      v.txt('BRACKET STARTING', W / 2, 420, 72, '#ffe45e');
+      v.txt(left + (left === 1 ? ' PLACE LEFT' : ' PLACES LEFT'), W / 2, 500, 48, '#fff');
+    } else board(st.boardFlip = (t / 7 | 0) % 2 ? 'solo' : 'king', W / 2, 400, -1);
+    for (let s = 0; s < 2; s++) { v.button(s ? W * 0.86 : W * 0.14, H - 220, s, s * 2); v.txt(bracketOn() ? 'PRESS TO JOIN' : 'PRESS TO PLAY', s ? W * 0.86 : W * 0.14, H - 150, 28, '#fff'); }
+  }
+  if (clip) {
+    v.txt('CUT OF THE DAY', W / 2, H - 170, 72, '#ffe45e');
+    v.txt(new Date(clip.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }), W / 2, H - 100, 46, '#fff');
+    for (let s = 0; s < 2; s++) v.txt(bracketOn() ? 'PRESS TO JOIN' : 'PRESS TO PLAY', s ? W * 0.86 : W * 0.14, H - 150, 36, '#fff');
+    if (r.over) v.txt(SIDE[r.over.winner].name + ' CUTS ' + SIDE[r.over.loser].name, W / 2, H * 0.3, 92, SIDE[r.over.winner].ui);
+  }
+  if (st.mode === 'join') {
+    v.shade(0.35);
+    const who = st.joined[0] ? 0 : 1, o = 1 - who;
+    v.txt(SIDE[who].name + ' IS READY', W / 2, 220, 84, SIDE[who].ui);
+    v.txt('A friend can press ' + SIDE[o].key + ' to fight ' + SIDE[who].name, W / 2, 320, 44, '#fff');
+    v.txt('or play the computer in ' + Math.ceil(Math.max(0, st.pause)), W / 2, 380, 36, '#ffe9c2');
+    v.button(o ? W * 0.86 : W * 0.14, H - 220, o);
+  }
+  if (st.mode === 'result') {
+    v.shade(0.4); const w = st.won;
+    v.txt(SIDE[w].name + ' WINS', W / 2, 250, 130, SIDE[w].ui);
+    v.txt(st.score[w] + ' - ' + st.score[1 - w], W / 2, 380, 80, '#fff');
+    if (st.champ.streak > 1) v.txt(st.champ.streak + ' WINS IN A ROW', W / 2, 470, 46, '#ffe45e');
+  }
+  if (st.mode === 'stay') {
+    v.shade(0.3); const c = st.champ.side, o = 1 - c;
+    v.txt(SIDE[c].name + ' STAYS ON THE ROOF', W / 2, 200, 72, SIDE[c].ui);
+    v.txt('Streak ' + st.champ.streak, W / 2, 285, 50, '#ffe45e');
+    v.txt('Next challenger: press ' + SIDE[o].key + '  (' + Math.ceil(Math.max(0, st.pause)) + ')', W / 2, 370, 42, '#fff');
+    v.button(o ? W * 0.86 : W * 0.14, H - 220, o);
+  }
+  if (st.mode === 'entry') {
+    v.shade(0.55); const e = st.entry, ini = e.ini;
+    v.txt(e.list === 'bracket' ? 'JOIN THE BRACKET' : e.list === 'king' ? 'KING OF THE ROOF' : 'SOLO LADDER', W / 2, 150, 60, '#ffe45e');
+    v.txt(e.list === 'bracket' ? 'PLAYER #' + (st.tourney.names.length + 1) + '  ·  ' + SIDE[e.side].name + ': PICK THREE LETTERS' : SIDE[e.side].name + ': ' + e.score + (e.list === 'king' ? ' wins in a row' : ' kites cut') + ', a top ' + SIZE + ' score!', W / 2, 225, 38, '#fff');
+    for (let i = 0; i < 3; i++) {
+      const ch = i < ini.name.length ? ini.name[i] : i === ini.name.length ? LETTERS[ini.i] : '_';
+      const cur = i === ini.name.length;
+      v.rr(W / 2 - 230 + i * 160, 300, 140, 170, 22, cur ? SIDE[e.side].kite[0] : 'rgba(255,255,255,.12)');
+      v.txt(ch, W / 2 - 160 + i * 160, 388, 120, cur && !v.contrast && !v.reduceMotion && (t * 3 | 0) % 2 ? '#ffe45e' : '#fff');
+    }
+    v.txt('TAP ' + SIDE[e.side].key + ' = next letter      HOLD ' + SIDE[e.side].key + ' = keep it', W / 2, 545, 36, '#ffe9c2');
+    v.txt(Math.ceil(Math.max(0, e.t)) + '', W / 2, 610, 42, '#fff');
+  }
+  if (st.mode === 'bracket') { v.shade(0.65); v.bracket(st.tourney.draw.rounds(), st.tourney.match.id); }
+  if (st.mode === 'bracketReady') {
+    v.shade(0.65); const b = st.tourney;
+    v.txt('NEXT MATCH', W / 2, 155, 70, '#ffe45e');
+    for (let s = 0; s < 2; s++) {
+      const x = s ? W * 0.75 : W * 0.25;
+      v.txt(playerLabel(b.match.players[s]), x, 300, 70, SIDE[s].ui);
+      v.txt(SIDE[s].name + '  ·  ' + SIDE[s].key, x, 390, 48, '#fff');
+      v.button(x, 500, s);
+      v.txt(b.ready[s] ? 'READY!' : 'PRESS YOUR BUTTON', x, 610, 38, '#fff');
+    }
+    v.txt('WAITING  ' + Math.ceil(Math.max(0, st.pause)), W / 2, 720, 42, '#ffe45e');
+    v.txt('ONE READY? THEY GO THROUGH.', W / 2, 780, 36, '#fff');
+    v.txt('BOTH AWAY FOR 2 WAITS? BRACKET ENDS.', W / 2, 830, 36, '#fff');
+  }
+  if (st.mode === 'bracketResult') {
+    v.shade(0.65); v.txt(playerLabel(st.tourney.match.players[st.won]) + ' WINS', W / 2, 300, 90, SIDE[st.won].ui);
+    v.txt(st.walkover ? 'WALKOVER' : st.score[st.won] + ' - ' + st.score[1 - st.won], W / 2, 420, 64, '#fff');
+  }
+  if (st.mode === 'bracketChampion') {
+    v.shade(0.65); v.txt('BRACKET CHAMPION', W / 2, 140, 76, '#ffe45e');
+    v.crown(W / 2, 315, 5);
+    v.txt(playerLabel(st.tourney.draw.champion()), W / 2, 425, 120, '#fff');
+    v.txt('TAKE THE PAPER CROWN!', W / 2, 550, 55, '#ffe45e');
+  }
+  if (st.mode === 'board') { v.shade(0.5); board(st.entry.list, W / 2, 160, st.entry.shown); }
+  if (st.op) operator();
+}
+
+function hud() {
+  const r = st.r;
+  if (st.kind === 'solo') {
+    const s = st.solo;
+    v.txt('CUT ' + s.cut, W / 2, 70, 76, '#fff');
+    v.pips(s.side ? W - 60 : 60, 70, s.lives, 2, s.side, s.side ? -1 : 1);
+    v.txt('COMPUTER LEVEL ' + Math.round(st.cpu[1 - s.side] * 10), s.side ? 60 : W - 60, 70, 26, '#ffe9c2', s.side ? 'left' : 'right');
+  } else {
+    const ft = db.set.firstTo;
+    v.txt(st.kind === 'bracket' ? playerLabel(st.tourney.match.players[0]) : SIDE[0].name, 60, 60, 40, SIDE[0].ui, 'left'); v.pips(80, 115, st.score[0], ft, 0, 1);
+    v.txt(st.kind === 'bracket' ? playerLabel(st.tourney.match.players[1]) : SIDE[1].name, W - 60, 60, 40, SIDE[1].ui, 'right'); v.pips(W - 80, 115, st.score[1], ft, 1, -1);
+    v.txt(st.kind === 'demo' ? 'DEMO' : 'ROUND ' + st.roundNo, W / 2, 60, 34, '#ffe9c2');
+    if (st.champ && st.kind === 'duel') v.txt('streak ' + st.champ.streak, st.champ.side ? W - 60 : 60, 160, 26, '#ffe45e', st.champ.side ? 'right' : 'left');
+  }
+  for (let s = 0; s < 2; s++) {
+    const x = s ? W * 0.7 : W * 0.3;
+    v.bar(x, H - 36, 220, r.k[s].hp, '#fffbe2');
+    v.txt((st.human[s] ? SIDE[s].name : 'COMPUTER') + ' STRING', x, H - 52, 18, '#ffe9c2');
+    if (st.human[s] && st.mode === 'play' && st.taught[s] < 3) {
+      const tip = ['HOLD ' + SIDE[s].key + ' TO PULL', 'LET GO TO SPIN', 'CROSS THE OTHER STRING, KEEP PULLING'][st.taught[s]];
+      v.txt(tip, s ? W * 0.75 : W * 0.25, H - 250, 30, '#fff');
+    }
+  }
+}
+
+function board(list, x, y, mark) {
+  const L = db[list];
+  v.txt(list === 'king' ? 'KING OF THE ROOF  ·  wins in a row' : 'SOLO LADDER  ·  computer kites cut', x, y, 34, '#ffe45e');
+  if (!L.length) { v.txt('No names yet. Be the first.', x, y + 60, 30, '#fff'); return; }
+  L.forEach((e, i) => {
+    const yy = y + 56 + i * 42, c = i === mark ? '#ffe45e' : '#fff';
+    v.txt((i + 1) + '.', x - 170, yy, 30, c, 'right'); v.txt(e.name, x - 140, yy, 30, c, 'left'); v.txt(String(e.score), x + 170, yy, 30, c, 'right');
+  });
+}
+
+function operator() {
+  const s = db.set, n = stats(db.log);
+  v.rr(W / 2 - 430, 90, 860, 640, 26, 'rgba(20,6,30,.92)');
+  v.txt('BOOTH OPERATOR', W / 2, 140, 46, '#ffe45e');
+  const rows = [
+    ['1  First to', s.firstTo + ' cuts'], ['2  Computer starts at', 'level ' + Math.round(s.cpu * 10)],
+    ['3  Sound', s.sound ? 'on' : 'off'], ['4  Back to demo after', s.idle + ' s'],
+    ['5  Download match log', 'CSV'], ['6  Clear boards and log', st.wipeArm > performance.now() ? 'press 6 again' : 'press twice'],
+    ['7  Bracket', s.bracket ? s.bracket + ' players' : 'off'], ['8  High contrast', s.highContrast ? 'on' : 'off'], ['F  Full screen', ''], ['Esc  Close', '']
+  ];
+  rows.forEach(([a, b], i) => { v.txt(a, W / 2 - 380, 210 + i * 44, 28, '#fff', 'left', 0); v.txt(b, W / 2 + 380, 210 + i * 44, 28, '#ffe9c2', 'right', 0); });
+  v.txt(`Today: ${n.matches} matches, ${n.players} players, ${n.duels} duels, ${n.avg.toFixed(0)} s a match, ${n.perHour.toFixed(1)} matches an hour`, W / 2, 650, 24, '#9dffce', 'center', 0);
+  v.txt('Nothing personal is stored: only three letters a player picks.', W / 2, 690, 22, '#ffe9c2', 'center', 0);
+}
+
+// ---------- start
+v.size();
+sfx.setOn(db.set.sound);
+document.fonts.load('800 40px B').finally(() => {
+  if (demo === 'duel') startMatch('duel', [false, false], [0.86, 0.8]), st.kind = 'duel';
+  else if (demo === 'solo') { soloStart(0); st.human = [false, false]; st.cpu[0] = 0.85; }
+  else attract();
+  if (Q.has('test')) { // tests drive the clock by hand: window.__rd.run(seconds)
+    let t = 0;
+    window.__rd = { st, db, io, run(sec) { for (let i = 0; i < sec * 60; i++) tick(t += 1000 / 60); return st.mode; } };
+  } else requestAnimationFrame(frame);
+});
+// Idle booth: a half-played turn with nobody touching goes back to the demo.
+if (!Q.has('test')) setInterval(() => {
+  const n = performance.now();
+  if (io.idleFor(n) > db.set.idle && ['play', 'between', 'join'].includes(st.mode) && st.kind !== 'demo' && st.kind !== 'bracket' && !demo) attract();
+}, 1000);
+
+return {  };
+})();
+})();
+</script>
+</body>
+</html>
